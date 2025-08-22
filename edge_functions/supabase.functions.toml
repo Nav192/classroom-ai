@@ -1,0 +1,8 @@
+[functions.explain_material]
+path = "edge_functions/explain_material.js"
+
+[functions.generate_quiz]
+path = "edge_functions/generate_quiz.js"
+
+[functions.rag_query]
+path = "edge_functions/rag_query.js"

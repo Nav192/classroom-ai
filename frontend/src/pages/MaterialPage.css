@@ -1,0 +1,23 @@
+.material-page {
+  background-color: var(--background-color);
+  min-height: 100vh;
+}
+
+.page-header {
+  padding: 30px 0;
+}
+
+.page-header h2 {
+  color: var(--primary-color);
+  text-align: center;
+}
+
+.page-content {
+  padding: 20px 0 40px;
+}
+
+@media (max-width: 768px) {
+  .page-header {
+    padding: 20px 0;
+  }
+}
